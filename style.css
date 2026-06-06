@@ -1,22 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600&display=swap');
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3.5rem;
+    margin-bottom: 0;
+}
+
+#ingresarTarea {
+    font-weight: 400;
+    font-size: 1.4rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+input[type="text"], select, #botonAgregar {
+    font-family: 'Poppins', sans-serif;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 1rem;
+    margin: 5px;
+    background-color: #fff;
+    outline: none;
+}
+
+#botonAgregar {
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+#botonAgregar:hover {
+    background-color: #f0f0f0;
+}
+
+
+h2:last-of-type {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+    padding: 15px 0;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
 .task-item {
-    padding: 15px; 
-    margin: 10px auto;
-    border-left: 5px solid blue;
+    padding: 10px 15px;
+    margin: 15px auto;
+    border: 2px solid #000; 
+    border-radius: 8px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     background: white;
+    transition: all 0.3s ease;
 }
 
+.tarea-contenido {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tarea-contenido small {
+    font-size: 1.1rem;
+}
+
+.tarea-contenido p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+
+.tarea-acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.tarea-acciones button {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 2px solid #000;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.botonCompletar { background-color: #85e085; }
+.botonUrgente { background-color: #ffb84d; }
+.botonBorrar { background-color: #ff6666; }
+
+
 .completed {
-    background-color: #e0e0e0;
-    text-decoration: line-through;
-    opacity: 0.6;
-    border-left-color: gray;
+    background-color: #85e085; 
 }
 
 .urgent {
-    border-left-color: red;
-    background-color: #fff0f0;
-    font-weight: bold;
+    background-color: #fff3cd;
+    border: 3px solid #ffb84d;
+}
+
+
+
+
+.contador {
+    text-align: left;
+    font-size: 1.2rem;
+    margin-top: 30px;
+    font-weight: 500;
 }

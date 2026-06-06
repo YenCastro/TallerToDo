@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Task Manager </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> Task Manager </h1>
+    <h2 id="ingresarTarea"> Ingrese la tarea que desea agregar</h2>
+    <div id="mensajeError" style="color: red; display: none;">Por favor, escribe una tarea</div>
+
+<input id="InputTarea" type="text" placeholder="Ingresar tarea">
+<select id="CategoriaTarea"> 
+    <option value="🎮 Hobbies"> 🎮 Hobbies </option>
+    <option value="💼 Trabajo "> 💼 Trabajo </option>
+    <option value="✏️ Estudio"> ✏️ Estudio </option>
+    <option value="⚽ Deporte "> ⚽ Deporte </option>
+    <option value="🔴 Urgente"> 🔴 Urgente</option>
+    <option value="Otra"> Otra... </option>
+</select>
+
+<input id="InputOtraCategoria" type="text" placeholder="¿Qué categoría?" style="display: none;">
+ <button id="botonAgregar">Agregar</button>
+
+<h2> Lista de tareas </h2>
+<ul id="listaTareas"></ul>
+
+
+<hr />
+<div class="contador">
+    Totales: <span id="tareasTotales">0</span> | 
+    Completadas: <span id="tareasCompletas">0</span>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.task-item {
+    padding: 15px; 
+    margin: 10px auto;
+    border-left: 5px solid blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+
+.completed {
+    background-color: #e0e0e0;
+    text-decoration: line-through;
+    opacity: 0.6;
+    border-left-color: gray;
+}
+
+.urgent {
+    border-left-color: red;
+    background-color: #fff0f0;
+    font-weight: bold;
+}
